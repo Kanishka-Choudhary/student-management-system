@@ -1,0 +1,32 @@
+body {
+    background: #f5f7fb;
+    font-family: "Poppins", sans-serif;
+}
+
+.card {
+    border-radius: 12px;
+}
+
+.btn {
+    border-radius: 8px;
+}
+
+.table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.navbar {
+    box-shadow: 0px 4px 10px rgba(0,0,0,.08);
+}
+
+input,
+select,
+textarea {
+    border-radius: 8px !important;
+}
+
+.card:hover{
+    transform: translateY(-3px);
+    transition:.3s;
+}

@@ -1,4 +1,4 @@
-const Student = require("../models/Student");
+const Student = require("../models/user");
 
 // GET /students
 const getStudents = async (req, res) => {
